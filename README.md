@@ -1,17 +1,27 @@
-# 星布谷地 · 花卉杂交助手与友邻喜好速查
+# 星布谷地 · 花卉杂交、友邻喜好与菜谱速查
 
-[友邻喜好速查](https://lucun66.github.io/petit-planet-flowers/neighbors.html) · [花卉杂交助手](https://lucun66.github.io/petit-planet-flowers/) · [查看高清路线长图](https://lucun66.github.io/petit-planet-flowers/routes.png) · [下载离线版 HTML](https://raw.githubusercontent.com/lucun66/petit-planet-flowers/main/index.html)
+[菜谱速查](https://lucun66.github.io/petit-planet-flowers/recipes.html) · [友邻喜好速查](https://lucun66.github.io/petit-planet-flowers/neighbors.html) · [花卉杂交助手](https://lucun66.github.io/petit-planet-flowers/) · [查看高清路线长图](https://lucun66.github.io/petit-planet-flowers/routes.png) · [下载离线版 HTML](https://raw.githubusercontent.com/lucun66/petit-planet-flowers/main/index.html)
 
 从 14 种花的 93 个花色中选择目标，查看 52 条配方。输入现有亲本的数量，就能生成可放大、可保存的花圃摆放图。
 
 ![花卉杂交助手首页](preview.png)
+
+## 菜谱速查
+
+[打开菜谱](https://lucun66.github.io/petit-planet-flowers/recipes.html)，直接按菜名、食材、友邻或增益效果搜索。用空格分隔多个关键词，也能按厨具和菜谱类型筛选。
+
+- 点「选食材反查」按实际库存添加食材和份数。结果可切换「相关菜谱」「材料齐全」「只差一份」。每道菜单独计算，单份食材只匹配一格。
+- 点菜谱卡片查看配方、可替换的食材、烹饪等级或秘方来源。紫色和金色是品质要求，红黄绿蓝代表食材颜色。材料齐全时仍需满足厨具、等级或秘方要求。
+- 收录 [BWIKI 烹饪](https://wiki.biligame.com/xbgd/烹饪) 列出的 149 道固定配方，含 21 道秘制菜。概率产物和失败产物不计入。部分活动菜谱目前可能无法取得。
+- 图标、等级来自 [BWIKI 食物筛选](https://wiki.biligame.com/xbgd/食物筛选) 及烹饪图鉴，另参考 [Ask Petit Planet](https://askpetitplanet.com/zh-hans/wiki/cooking) 和 [木木食材分类表](https://mumu-petitplanet.com/zh-cn/cooking/ingredients/)。荤素大类按食材类型归纳，特殊情况以游戏为准。
 
 ## 友邻喜好速查
 
 点击首页的「友邻喜好」，或直接收藏 [轻量速查页](https://lucun66.github.io/petit-planet-flowers/neighbors.html)。独立页内嵌所有数据和图标，不加载花圃算法和花卉图。离线使用完整功能请保存 `index.html`。
 
 - 输入名字、拼音或首字母（如 `mdl`）查友邻，也可以按初遇地点筛选。
-- 输入礼物、词条或直接点选卡片上的物品，优先显示喜爱和好感匹配项。比如「杂草」是绵朵莉喜爱的礼物，也是缇卡的反感词条。
+- 输入礼物、词条或点选好感与反感词条，优先显示喜爱和好感匹配项。比如「杂草」是绵朵莉喜爱的礼物，也是缇卡的反感词条。
+- 点击喜爱礼物可查看 9 道料理的配方和 27 件其他礼物的来源，部分家具附制作材料。参考 [Petit Planet 101](https://petitplanet101.com/zh-cn/guides/neighbor-gifts/)、GameWith 和 BWIKI，各物品详情内附资料链接。
 - 截至 2026 年 12 月 17 日，已对照 [BWIKI 友邻档案](https://wiki.biligame.com/xbgd/友邻档案) 与 [GameWith 友邻一览](https://gamewith.ai/petitplanet/zh-hans/neighbors)，核对 10 位友邻的生日、36 件喜爱礼物、51 条好感和 22 条反感记录。头像和礼物图标来自 BWIKI。初遇分组参考[米游社公测星海旅行路书](https://www.miyoushe.com/sr/article/80277161)。公测加分资料存在分歧，暂不标注固定分值。
 
 ## 花卉杂交助手使用方法
