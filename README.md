@@ -1,12 +1,20 @@
-# 星布谷地 · 花卉杂交助手
+# 星布谷地 · 花卉杂交助手与友邻喜好速查
 
-[在线使用](https://lucun66.github.io/petit-planet-flowers/) · [查看高清路线长图](https://lucun66.github.io/petit-planet-flowers/routes.png) · [下载离线版 HTML](https://raw.githubusercontent.com/lucun66/petit-planet-flowers/main/index.html)
+[友邻喜好速查](https://lucun66.github.io/petit-planet-flowers/neighbors.html) · [花卉杂交助手](https://lucun66.github.io/petit-planet-flowers/) · [查看高清路线长图](https://lucun66.github.io/petit-planet-flowers/routes.png) · [下载离线版 HTML](https://raw.githubusercontent.com/lucun66/petit-planet-flowers/main/index.html)
 
 从 14 种花的 93 个花色中选择目标，查看 52 条配方。输入现有亲本的数量，就能生成可放大、可保存的花圃摆放图。
 
 ![花卉杂交助手首页](preview.png)
 
-## 使用方法
+## 友邻喜好速查
+
+点击首页的「友邻喜好」，或直接收藏 [轻量速查页](https://lucun66.github.io/petit-planet-flowers/neighbors.html)。独立页内嵌所有数据和图标，不加载花圃算法和花卉图。离线使用完整功能请保存 `index.html`。
+
+- 输入名字、拼音或首字母（如 `mdl`）查友邻，也可以按初遇地点筛选。
+- 输入礼物、词条或直接点选卡片上的物品，优先显示喜爱和好感匹配项。比如「杂草」是绵朵莉喜爱的礼物，也是缇卡的反感词条。
+- 截至 2026 年 12 月 17 日，已对照 [BWIKI 友邻档案](https://wiki.biligame.com/xbgd/友邻档案) 与 [GameWith 友邻一览](https://gamewith.ai/petitplanet/zh-hans/neighbors)，核对 10 位友邻的生日、36 件喜爱礼物、51 条好感和 22 条反感记录。头像和礼物图标来自 BWIKI。初遇分组参考[米游社公测星海旅行路书](https://www.miyoushe.com/sr/article/80277161)。公测加分资料存在分歧，暂不标注固定分值。
+
+## 花卉杂交助手使用方法
 
 1. 选择花种，在路线图上点选目标花色。「路线总览」可以搜索花名、花色或产地。
 2. 填入每种亲本的株数。同色自交填总数。未填写时，每种花色默认用 4 株演示。
@@ -32,4 +40,4 @@
 
 ## 网站更新
 
-GitHub Pages 从 `main` 分支根目录发布。更新 `index.html` 并推送后，GitHub 会自动部署，无需安装依赖。
+GitHub Pages 从 `main` 分支根目录发布。更新网页文件并推送后，GitHub 会自动部署，无需安装依赖。
