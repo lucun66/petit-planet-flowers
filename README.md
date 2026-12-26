@@ -1,10 +1,19 @@
-# 星布谷地 · 花卉杂交、友邻喜好与菜谱速查
+# 星布谷地 · 星海探索、花卉杂交、友邻喜好与菜谱速查
 
-[菜谱速查](https://lucun66.github.io/petit-planet-flowers/recipes.html) · [友邻喜好速查](https://lucun66.github.io/petit-planet-flowers/neighbors.html) · [花卉杂交助手](https://lucun66.github.io/petit-planet-flowers/) · [查看高清路线长图](https://lucun66.github.io/petit-planet-flowers/routes.png) · [下载离线版 HTML](https://raw.githubusercontent.com/lucun66/petit-planet-flowers/main/index.html)
+[星海探索](https://lucun66.github.io/petit-planet-flowers/sea.html) · [菜谱速查](https://lucun66.github.io/petit-planet-flowers/recipes.html) · [友邻喜好速查](https://lucun66.github.io/petit-planet-flowers/neighbors.html) · [花卉杂交助手](https://lucun66.github.io/petit-planet-flowers/) · [查看高清路线长图](https://lucun66.github.io/petit-planet-flowers/routes.png) · [下载离线版 HTML](https://raw.githubusercontent.com/lucun66/petit-planet-flowers/main/index.html)
 
 从 14 种花的 93 个花色中选择目标，查看 52 条配方。输入现有亲本的数量，就能生成可放大、可保存的花圃摆放图。
 
 ![花卉杂交助手首页](preview.png)
+
+## 星海探索
+
+[直接打开星图](https://lucun66.github.io/petit-planet-flowers/sea.html) 或从主站进入「星海探索」。禾夏 H83、沐雪季禾夏 H84、塔法 T31 各收录 12 座固定星屿。点岛看特产、解锁条件、花色与各档收获，点物品或生物可跨区反查。随机邂逅不标固定位置。
+
+- 丰饶对应「超绝好运」。登岛权重来自公开配置，遇到保底或特殊条件时实际概率可能不同。种子按箱估算，果实按株计算。
+- 沐雪季鱼虫、赶海、花朵数量及迎客松种子来自玩家分享的《沐雪季星屿产出对照》，尚待独立验证。缺项保留为待补，零只代表图中该次观察。物种总数和每次收获分开显示。
+- 选择档位后点「记收获」，保存单次结果，按岛和档位统计均值与范围。空项不计入，0 参与统计。记录仅保存在当前浏览器，未启用本地存储时会提示。
+- 2026 年 12 月 26 日核对了 [BWIKI 星海地图](https://wiki.biligame.com/xbgd/星海地图)、[星屿一览](https://wiki.biligame.com/xbgd/星屿一览)、[木木星海图鉴](https://mumu-petitplanet.com/zh-cn/islands/)、[星海旅行路书](https://www.miyoushe.com/planet/article/80277161)、[漂流星资料](https://www.taptap.cn/moment/877264278481013587)、[planet_wiki](https://github.com/jesongit/planet_wiki/blob/HEAD/public/data/starsea-travel.json) 和 [CozyGameData](https://github.com/devilr33f/CozyGameData/blob/HEAD/ExcelBinOutput/BStellarSeaStarCfg.json)。游戏底图、标记和星屿预览取自 BWIKI，文字资料遵循 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 
 ## 菜谱速查
 
