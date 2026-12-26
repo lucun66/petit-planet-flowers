@@ -13,8 +13,9 @@
 - 用底部风景卡切换星区。点月牙驿站返回区域概览，点友邻头像查喜好。电脑端可用滚轮缩放、拖动星图，手机端支持浏览器双指缩放。
 - 岛屿详情里的「标记已探索」用于自行记录到访进度。探索度只保存在当前浏览器，不读取游戏账号。
 
-- 丰饶对应「超绝好运」。登岛权重来自公开配置，遇到保底或特殊条件时实际概率可能不同。种子按箱估算，果实按株计算。
-- 沐雪季鱼虫、赶海、花朵数量及迎客松种子来自玩家分享的《沐雪季星屿产出对照》，尚待独立验证。缺项保留为待补，零只代表图中该次观察。物种总数和每次收获分开显示。
+- 丰饶对应「超绝好运」。登岛权重来自公开配置，遇到保底或特殊条件时实际概率可能不同。果实按株计算。36 座岛的基础宝箱及漂流星兑换量参考 [GameWith 星海旅行](https://gamewith.ai/petitplanet/zh-hans/articles/starsea-voyage-guide) 和各岛攻略，点击「本岛攻略」可以核对。丰富、丰饶的种子数参考玩家路书，按箱估算。
+- 沐雪季鱼虫、赶海、花朵数量来自玩家分享的《沐雪季星屿产出对照》，尚待独立验证。缺项保留为待补，零只代表图中该次观察。禾夏 H83 和塔法 T31 暂缺按岛分档的单次捕获记录。
+- 「可能遇见」收录 121 种生物的图标，来自 [BWIKI 星屿一览](https://wiki.biligame.com/xbgd/星屿一览)。点图标可反查出没地点，搜索时自动展开并高亮命中的生物。
 - 选择档位后点「记收获」，保存单次结果，按岛和档位统计均值与范围。空项不计入，0 参与统计。记录仅保存在当前浏览器，未启用本地存储时会提示。
 - 2026 年 12 月 26 日核对了 [BWIKI 星海地图](https://wiki.biligame.com/xbgd/星海地图)、[星屿一览](https://wiki.biligame.com/xbgd/星屿一览)、[木木星海图鉴](https://mumu-petitplanet.com/zh-cn/islands/)、[星海旅行路书](https://www.miyoushe.com/planet/article/80277161)、[漂流星资料](https://www.taptap.cn/moment/877264278481013587)、[planet_wiki](https://github.com/jesongit/planet_wiki/blob/HEAD/public/data/starsea-travel.json) 和 [CozyGameData](https://github.com/devilr33f/CozyGameData/blob/HEAD/ExcelBinOutput/BStellarSeaStarCfg.json)。游戏底图、标记和星屿预览取自 BWIKI，驿站和星区缩略图参考 [Gameta](https://gameta.gg/petit-planet/zh-hans/starsea-map/)，文字资料遵循 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 
