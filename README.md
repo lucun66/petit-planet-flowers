@@ -45,6 +45,12 @@
 3. 在「摆放设置」里选择是否计算斜角，或按两株一组隔离摆放。点花圃里的花能查看相邻配对。
 4. 按图留出可种植的空地，每天给亲本浇水。点击「保存摆放图」可导出 PNG。
 
+### 同色复制
+
+在「花圃摆放」旁点「同色复制」，选择想多种一株的花色。也可以从基础花色或培育步骤进入。查询按已收录配方区分同色配对、异色配对和路线终点，点配方即可查看摆放图。
+
+符合配方的亲本有时会长出与亲本同色的新芽。两株同色花没有已知配方时，建议改用可配对的异色花或上一代亲本。此建议来自[晴川攻略第 5、6 图](https://www.taptap.cn/moment/884243647984305183)、[韩国玩家花田对照](https://gall.dcinside.com/mgallery/board/view/?id=petitplanet&no=24233&page=10)和[瑰茶帝王花记录](https://www.reddit.com/r/PetitPlanet/comments/1yoxmw5/proving_a_faq_can_rare_flowers_breed_more_rare/)，暂未逐色验证。配方箭头只表示新花色目标。[B 站攻略简介](https://www.bilibili.com/video/BV1rekZzWEJT/)仅用于核对浇水和花苞条件。
+
 网页把数量和偏好保存在当前浏览器。在线版和本地文件各自保存。离线使用时，只需保存 `index.html` 并用浏览器打开。
 
 ## 如何理解摆放结果
