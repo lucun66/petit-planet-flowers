@@ -32,6 +32,7 @@
 [打开菜谱](https://lucun66.github.io/petit-planet-flowers/recipes.html)，直接按菜名、食材、友邻或增益效果搜索。用空格分隔多个关键词，也能按厨具和菜谱类型筛选。
 
 - 点「选食材反查」按实际库存添加食材和份数。结果可切换「相关菜谱」「材料齐全」「只差一份」。每道菜单独计算，单份食材只匹配一格。
+- 菜谱卡片中相同要求的食材合并显示。「鱼 × 2」表示需要两份，反查时「鱼 1/2」表示已匹配一份。不同品质的食材分开计算。友邻头像表示这是对方喜爱的料理。
 - 点菜谱卡片查看配方、可替换的食材、烹饪等级或秘方来源。紫色和金色是品质要求，红黄绿蓝代表食材颜色。材料齐全时仍需满足厨具、等级或秘方要求。
 - 收录 [BWIKI 烹饪](https://wiki.biligame.com/xbgd/烹饪) 列出的 149 道固定配方，含 21 道秘制菜。概率产物和失败产物不计入。部分活动菜谱目前可能无法取得。
 - 图标、等级来自 [BWIKI 食物筛选](https://wiki.biligame.com/xbgd/食物筛选) 及烹饪图鉴，另参考 [Ask Petit Planet](https://askpetitplanet.com/zh-hans/wiki/cooking) 和 [木木食材分类表](https://mumu-petitplanet.com/zh-cn/cooking/ingredients/)。荤素大类按食材类型归纳，特殊情况以游戏为准。
