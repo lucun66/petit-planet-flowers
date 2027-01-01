@@ -2,7 +2,7 @@
 
 [星海探索](https://lucun66.github.io/petit-planet-flowers/sea.html) · [菜谱速查](https://lucun66.github.io/petit-planet-flowers/recipes.html) · [友邻喜好速查](https://lucun66.github.io/petit-planet-flowers/neighbors.html) · [花卉杂交助手](https://lucun66.github.io/petit-planet-flowers/) · [查看高清路线长图](https://lucun66.github.io/petit-planet-flowers/routes.png) · [下载离线版 HTML](https://raw.githubusercontent.com/lucun66/petit-planet-flowers/main/index.html)
 
-从 14 种花的 93 个花色中选择目标，查看 52 条配方。输入现有亲本的数量，就能生成可放大、可保存的花圃摆放图。
+从 14 种花的 93 个花色中选择目标，查看 51 条配方和 1 条待实测路线。输入现有亲本的数量，就能生成可放大、可保存的花圃摆放图。
 
 ![花卉杂交助手首页](preview.png)
 
@@ -59,9 +59,13 @@
 
 ## 数据与素材
 
-资料核对至 2026 年 12 月 15 日。星漫风铃草收录两种配法。矮牵牛的国服获取途径与配方仍待实测。
+花卉资料核对至 2027 年 1 月 1 日。
 
-- [星布谷地 BWIKI](https://wiki.biligame.com/xbgd/杂交) 提供 13 种花的配方及 87 个花色图标。背景来自 [BWIKI 首页](https://wiki.biligame.com/xbgd/首页)。
+- 矮牵牛种子在缇卡亲密度达到 8 级并完成「毕业论文的新进展」后解锁。任务送一包白色种子，格连商店出售白、红、紫三色。点矮牵牛路线旁的「缇卡 8 级」可查喜好。参见 [BWIKI 种子说明](https://wiki.biligame.com/xbgd/白矮牵牛种子) 和[木木矮牵牛图鉴](https://mumu-petitplanet.com/zh-cn/planting/flowers/f5854/)。
+- 星漫风铃草优先用绯粉配淡蓝。[木木风铃草图鉴](https://mumu-petitplanet.com/zh-cn/planting/flowers/f5851/)另列绯粉自交，站内保留此路线并标注「待实测」。同色复制查询不将它计为已核对的配方。
+- 「培育步骤」与「同色复制」按花株品质显示采摘退化参考次数。蓝、紫、金品质分别约为 7、6、5 次，具体次数来自社区整理。
+
+- [星布谷地 BWIKI](https://wiki.biligame.com/xbgd/杂交) 提供 14 种花的 51 条配方、退化次数参考及 87 个花色图标。背景来自 [BWIKI 首页](https://wiki.biligame.com/xbgd/首页)。
 - [GameWith](https://gamewith.ai/petitplanet/zh-hans/articles/flower-guide) 用于核对配方和补充矮牵牛路线。[Ask Petit Planet](https://askpetitplanet.com/zh-hans/wiki/crops/flower-breeding/petunia) 提供 6 个矮牵牛图标。
 - 留空条件参考 [Petit Planet DB](https://petitplanetdb.wiki/flower-breeding)。其他种植资料和图源见页面底部。
 - 网页内嵌 [霞鹜 975 圆体](https://github.com/lxgw/975Yuan) 字体子集和 SIL OFL 1.1 许可全文。
