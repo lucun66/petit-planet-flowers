@@ -746,8 +746,7 @@ html{scroll-padding:5px}
  .slot{padding-inline:5px;gap:2px;font-size:12px}
  .slot img{width:18px;height:18px}
 }
-@media(min-width:1280px){#recipePage.app.friend-page{max-width:1440px}}
-@media(min-width:1280px) and (max-width:1379px),(min-width:980px) and (max-width:1060px),(max-width:349px){
+@media(min-width:1280px),(min-width:980px) and (max-width:1060px),(max-width:349px){
  .dish-card{padding-inline:10px}
 }
 @media(max-width:1279px){#dishList{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -840,7 +839,7 @@ html{scroll-padding:5px}
 #goods{max-height:16svh;overflow:auto}
 #pickDialog .modal-content{min-height:0}
 @media(min-height:620px){
- .cookbook-tools:not(:has(#basket:not([hidden]))){position:sticky;top:5px;z-index:3}
+ .cookbook-tools:not(:has(#basket:not([hidden]))){position:sticky;z-index:3}
  .dish-card{scroll-margin-top:138px}
 }
 @media(max-width:570px){#cookTop{padding:7px 11px;font-size:13px}}
@@ -1101,6 +1100,7 @@ html{scroll-padding:5px}
 #seaClear,#clearDish,.friend-search #clearGift{display:grid;place-items:center;height:36px;min-width:33px;border-radius:50%}
 .cook-field input::-webkit-search-cancel-button{display:none}
 #clearDish{margin:-7px -7px -7px 0}
+.friend-search label{isolation:isolate} /* Keep the focused input below the adjacent clear button. */
 .friend-search label,.cook-field{height:42px;border-color:#eadbb7;gap:7px;background:#fffef8;color:#947f5a}
 .friend-search input::placeholder,.cook-field input::placeholder{color:#927e60;opacity:1}
 .friend-search label:focus-within,.cook-field:focus-within{border-color:#43ad90}
@@ -1127,9 +1127,10 @@ dialog .close{flex:none;min-width:36px;min-height:36px}
   .return-link:hover,.made-for:hover,.food-isle:hover{filter:brightness(1.05)}
 }
 @media(min-width:901px){
+  :root{--tool-width:1240px;scrollbar-gutter:stable}
   #routePanel,#planPanel{scroll-margin-top:calc(var(--head-size) + 8px)}
   .friend-card,.dish-card{scroll-margin-top:calc(var(--head-size) + 90px)}
-  .app:not(#seaPage){width:95%;max-width:1240px;padding-top:0;justify-content:flex-start}
+  .app:not(#seaPage){width:95%;max-width:var(--tool-width);padding-top:0;justify-content:flex-start}
   .top,.chart-top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;
     min-height:var(--head-size);padding:0;align-items:center;position:sticky;top:0;z-index:10}
   .top{margin:0 0 9px}
@@ -1138,11 +1139,16 @@ dialog .close{flex:none;min-width:36px;min-height:36px}
   .top .game-name{font-size:13px;margin-bottom:2px}
   .top h1{font-size:clamp(25px,2.26vw,32px);letter-spacing:.03em;white-space:nowrap}
   .below-top .top:before{content:"";position:absolute;inset:0 -2.55% -1px;background:#142e52d9;backdrop-filter:blur(14px);z-index:-1;box-shadow:0 4px 12px #10213b30;border-radius:0 0 25px 25px}
-  .friend-search,.cookbook-tools:not(:has(#basket:not([hidden]))){top:calc(var(--head-size) + 5px);padding:8px 12px}
-  .friend-search label,.cook-bar .cook-field{padding-inline:13px}
-  .friend-search,.cook-bar{gap:12px}
+  .friend-search,.cookbook-tools{top:calc(var(--head-size) + 5px);padding:8px 12px}
+  /* Reserve the same space for both filter groups, even when the result count changes. */
+  .friend-search,.cook-bar{gap:12px;--filter-space:clamp(490px,48vw,520px)}
+  .friend-search label,.cook-bar .cook-field{flex:0 1 calc(100% - var(--filter-space));padding-inline:13px}
+  #meetFilters,.cook-bar .pots{flex:1 0 auto;justify-content:space-between}
+  #meetFilters button{flex:1 0 auto}
+  #clearGift{margin-left:-60px}
+  #recipePage #pickFood{padding-block:8px}
   #seaPage{overflow:clip;--header:var(--head-size)}
-  #seaPage .chart-top{padding:0 2.5vw;gap:14px}
+  #seaPage .chart-top{padding:0 max(2.5%, (100% - var(--tool-width)) / 2);gap:14px}
   .below-top #seaPage .chart-top{background:#101526e6;backdrop-filter:blur(12px)}
   #seaPage #seaZones button{font-size:clamp(13px,min(1.17vw,2svh),22px)}
   #seaPage.inspecting #seaZones button{font-size:clamp(13px,min(1.17vw,1.95svh),22px)}
@@ -1168,7 +1174,7 @@ dialog .close{flex:none;min-width:36px;min-height:36px}
 @media(max-width:900px){
   :root{--safe:env(safe-area-inset-bottom,0px);--dock-clear:calc(80px + var(--safe))}
   html{scroll-padding-bottom:var(--dock-clear)}
-  .app:not(#seaPage){padding-top:max(7px,env(safe-area-inset-top));padding-bottom:var(--dock-clear);width:95%}
+  .app:not(#seaPage){padding-top:max(7px,env(safe-area-inset-top));padding-bottom:var(--dock-clear);width:95%;max-width:720px}
   .app header{position:relative;z-index:9}
   .app header .site-tabs{position:fixed;z-index:12;left:50%;transform:translateX(-50%);bottom:calc(10px + var(--safe));
     width:min(95%,446px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;
